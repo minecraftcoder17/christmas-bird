@@ -18,3 +18,5 @@ shape = SubResource("RectangleShape2D_0e48y")
 [node name="Gif" type="Sprite2D" parent="." unique_id=102417154]
 position = Vector2(-1, -5)
 texture = ExtResource("1_wtcfe")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
