@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://yuk05h6t0y14"]
 
-[ext_resource type="Texture2D" uid="uid://drgiyrkrs1k1q" path="res://birb.png" id="1_i8bdw"]
+[ext_resource type="Texture2D" uid="uid://drgiyrkrs1k1q" path="res://Assets/birb.png" id="1_i8bdw"]
 [ext_resource type="Script" uid="uid://dsvxwwmuqc117" path="res://Scenes/bird.gd" id="1_mcegt"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_mcegt"]
@@ -17,9 +17,7 @@ offset = Vector2(-9, -32)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1380901544]
 offset = Vector2(300, 0)
 limit_top = 0
-limit_bottom = 600
+limit_bottom = 640
 
-[node name="Area2D" type="Area2D" parent="." unique_id=118489644]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1896107881]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1896107881]
 shape = SubResource("CircleShape2D_mcegt")

@@ -1,0 +1,24 @@
+[gd_resource type="ParticleProcessMaterial" format=3 uid="uid://ybm8vhhslyvk"]
+
+[sub_resource type="Curve" id="Curve_oiiqh"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.16216218, 1), 0.0, 0.0, 0, 0, Vector2(0.7094595, 0.7865169), -0.7601922, -0.7601922, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_sh7jp"]
+curve = SubResource("Curve_oiiqh")
+
+[resource]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(1, 500, 1)
+angle_min = 1.0728835e-05
+angle_max = 1.0728835e-05
+initial_velocity_max = 360.22
+gravity = Vector3(0, 98, 0)
+scale_min = 0.5
+scale_max = 1.5
+scale_over_velocity_max = 344.09
+alpha_curve = SubResource("CurveTexture_sh7jp")
+turbulence_enabled = true
+turbulence_noise_scale = 9.2
+turbulence_influence_min = 0.065000005
